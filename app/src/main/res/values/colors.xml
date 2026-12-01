@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matched to the site: Bootstrap dark navbar and MUI dark background. -->
+    <color name="disbox_navbar">#FF212529</color>
+    <color name="disbox_background">#FF121212</color>
+    <color name="disbox_accent">#FF5865F2</color>
+    <color name="disbox_text">#FFFFFFFF</color>
+    <color name="disbox_text_secondary">#B3FFFFFF</color>
+    <color name="ic_launcher_background">#FF5865F2</color>
+</resources>

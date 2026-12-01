@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An isometric box, kept inside the 66dp adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,32 L76,43 L54,54 L32,43 Z" />
+    <path
+        android:fillColor="#FFE3E5FF"
+        android:pathData="M32,43 L54,54 L54,77 L32,66 Z" />
+    <path
+        android:fillColor="#FFC3C8FB"
+        android:pathData="M76,43 L76,66 L54,77 L54,54 Z" />
+</vector>

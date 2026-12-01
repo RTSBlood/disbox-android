@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Disbox Android (non officiel)</string>
+    <string name="retry">Réessayer</string>
+    <string name="error_title">Impossible de joindre Disbox</string>
+    <string name="error_message">Vérifiez votre connexion et réessayez.\n(%1$s)</string>
+    <string name="error_webview_title">Android System WebView requis</string>
+    <string name="error_webview_missing">Android System WebView est absent, désactivé ou en cours de mise à jour. Activez-le ou mettez-le à jour depuis le Play Store, puis rouvrez Disbox.</string>
+    <string name="error_webview_outdated">Votre Android System WebView est trop ancien pour Disbox. Mettez-le à jour depuis le Play Store, puis rouvrez Disbox.</string>
+    <string name="no_app_for_link">Aucune application ne peut ouvrir ce lien.</string>
+    <string name="saved_file">%1$s enregistré</string>
+    <string name="saved_to_downloads">Enregistré dans Téléchargements : %1$s</string>
+    <string name="download_started">Téléchargement de %1$s…</string>
+    <string name="download_failed">Échec du téléchargement.</string>
+</resources>

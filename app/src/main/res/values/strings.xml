@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Disbox Android (unofficial)</string>
+    <string name="retry">Retry</string>
+    <string name="error_title">Can\'t reach Disbox</string>
+    <string name="error_message">Check your connection and try again.\n(%1$s)</string>
+    <string name="error_webview_title">Android System WebView needed</string>
+    <string name="error_webview_missing">Android System WebView is missing, disabled or updating. Enable or update it from the Play Store, then reopen Disbox.</string>
+    <string name="error_webview_outdated">Your Android System WebView is too old for Disbox. Update it from the Play Store, then reopen Disbox.</string>
+    <string name="no_app_for_link">No app can open this link.</string>
+    <string name="saved_file">Saved %1$s</string>
+    <string name="saved_to_downloads">Saved to Downloads: %1$s</string>
+    <string name="download_started">Downloading %1$s…</string>
+    <string name="download_failed">Download failed.</string>
+</resources>
